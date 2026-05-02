@@ -1,1 +1,1 @@
-# ecommerce-project
+argocd-gitops-project
